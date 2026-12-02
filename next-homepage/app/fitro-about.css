@@ -1,0 +1,171 @@
+.orange-glass-chevron {
+  color: var(--accent-ink);
+  background: var(--accent);
+  border: 1px solid #ffb78d69;
+  box-shadow: inset 0 1px 1px #fff4;
+}
+
+.orange-glass-chevron:hover { background-color: var(--accent-hover); }
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .orange-glass-chevron {
+    background: linear-gradient(155deg, #fff3, transparent 54%), color-mix(in srgb, var(--accent) 78%, transparent);
+    -webkit-backdrop-filter: blur(8px) saturate(1.1);
+    backdrop-filter: blur(8px) saturate(1.1);
+  }
+  .orange-glass-chevron:hover {
+    background-color: color-mix(in srgb, var(--accent) 90%, transparent);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .orange-glass-chevron { background: var(--accent); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .orange-glass-chevron:hover {
+    background-color: var(--accent-hover);
+  }
+}
+
+.fitro-info {
+  padding-block: clamp(26px, 4vw, 54px) clamp(26px, 4vw, 48px);
+  border-block-start: 1px solid var(--line);
+  background: var(--paper);
+}
+.fitro-info-support {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px 32px;
+  padding: clamp(16px, 2.4vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: 19px;
+  background: var(--panel);
+  font-size: 13px;
+}
+.fitro-info-heading { display: flex; align-items: center; gap: 13px; }
+.fitro-info-heading h2 { font-size: clamp(17px, 2vw, 23px); font-weight: 800; line-height: 1.4; }
+.fitro-info-heading p { margin-block-start: 5px; color: var(--muted); }
+.fitro-info-headset {
+  display: grid;
+  place-items: center;
+  flex: 0 0 45px;
+  height: 45px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.fitro-info-contact { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 10px 16px; }
+.fitro-info-hours { margin: 0; }
+.fitro-info-hours dt { color: var(--muted); }
+.fitro-info-hours dd { margin: 0; font-weight: 720; }
+.fitro-info-phone { position: relative; inline-size: max-content; }
+.fitro-info-phone-button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding-inline: 12px;
+  border-radius: 9px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 800;
+}
+.fitro-info-phone-button svg { width: 17px; }
+.fitro-info-phone-button:hover, .fitro-info-phone-button[aria-expanded="true"] { background: var(--accent-hover); }
+.fitro-info-phone-number {
+  position: absolute;
+  z-index: 2;
+  inset: 100% 0 auto;
+  padding-block-start: 4px;
+  opacity: 0;
+  clip-path: inset(0 0 0 100%);
+  pointer-events: none;
+  font-weight: 720;
+  transition: clip-path var(--motion), opacity var(--motion);
+}
+.fitro-info-phone-button[aria-expanded="true"] + .fitro-info-phone-number {
+  opacity: 1;
+  clip-path: inset(-5px);
+  pointer-events: auto;
+}
+.fitro-info-phone-number a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.fitro-info-phone-number a:hover { color: var(--accent-hover); }
+
+.fitro-info-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.45fr);
+  gap: 20px clamp(16px, 3vw, 44px);
+  padding-block: clamp(25px, 4vw, 47px);
+}
+.fitro-info-columns h3 { margin-block-end: 4px; font-size: 15px; font-weight: 800; }
+.fitro-info-columns ul { margin: 0; padding: 0; list-style: none; }
+.fitro-info-columns address { font-style: normal; }
+.fitro-info-columns address, .fitro-info-identity p { color: var(--muted); font-size: 13px; line-height: 1.9; }
+.fitro-info-columns .fitro-info-office-links { margin-block-start: 3px; }
+.fitro-info-link {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 44px;
+  border-radius: 6px;
+  color: var(--ink);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.fitro-info-link:hover, .fitro-info-link:focus-visible { color: var(--accent-hover); }
+.fitro-info-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.fitro-info-closing {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.3fr);
+  align-items: start;
+  gap: 18px clamp(24px, 5vw, 70px);
+  padding-block-start: 24px;
+  border-block-start: 1px solid var(--line);
+}
+.fitro-info-identity { display: grid; grid-template-columns: max-content 44px; align-items: center; gap: 7px 14px; }
+.fitro-info-identity p { grid-area: 2 / 1 / 3 / -1; margin: 0; }
+.fitro-info-logo { display: inline-flex; align-items: center; gap: 9px; }
+.fitro-info-logo span { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #ffffff0a; }
+.fitro-info-logo strong { font: 800 26px/1 Arial, sans-serif; letter-spacing: .025em; }
+.fitro-info-social {
+  grid-area: 1 / 2;
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid #ffffff32;
+}
+.fitro-info-social:hover { border-color: var(--accent); }
+.fitro-info-registration, .fitro-info-legal { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 18px; color: var(--muted); font-size: 12px; }
+.fitro-info-registration { row-gap: 2px; }
+.fitro-info-legal { margin-block-start: 8px; }
+.fitro-info-legal > span { font-family: Arial, sans-serif; font-size: 10px; font-weight: 650; letter-spacing: .12em; }
+.fitro-info-policies { display: flex; flex-wrap: wrap; column-gap: 20px; }
+.fitro-info-policies .fitro-info-link { font-size: 13px; }
+.fitro-info-policies .fitro-info-policy-label { color: var(--muted); text-decoration: none; }
+.fitro-info :is(a, button):focus-visible { outline-offset: 2px; }
+
+@media (max-width: 850px) {
+  .fitro-info-support, .fitro-info-closing { grid-template-columns: minmax(0, 1fr); }
+  .fitro-info-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 550px) {
+  .fitro-info-columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
+}
+@media (max-width: 360px) {
+  .fitro-info-contact { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fitro-info-phone-number { transition: none; }
+}

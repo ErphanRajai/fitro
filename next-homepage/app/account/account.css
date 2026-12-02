@@ -1,0 +1,138 @@
+.account-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  width: 100%;
+  min-height: 570px;
+  overflow: clip;
+  border: 1px solid #ffffff26;
+  border-radius: 22px;
+  background: #171819;
+}
+
+.account-access {
+  display: grid;
+  align-content: center;
+  gap: 23px;
+  padding: clamp(26px, 4vw, 64px);
+}
+
+.account-modes {
+  display: flex;
+  align-items: stretch;
+  gap: 23px;
+  border-block-end: 1px solid var(--line);
+}
+
+.account-modes a {
+  display: flex;
+  align-items: center;
+  min-height: 45px;
+  padding-inline: 4px;
+  border-block-end: 2px solid transparent;
+  color: var(--muted);
+  font-size: .92rem;
+  font-weight: 700;
+}
+
+.account-modes a:hover,
+.account-modes a[aria-current="page"] { color: var(--ink); }
+.account-modes a[aria-current="page"] { border-color: var(--accent); }
+
+.information-page .account-heading h1 {
+  font-size: clamp(2rem, 3.35vw, 3.35rem);
+  font-weight: 850;
+  line-height: 1.35;
+}
+
+.account-heading p {
+  margin-block-start: 7px;
+  font-size: .94rem;
+}
+
+.account-fields { display: grid; gap: 14px; }
+.account-field { display: grid; gap: 6px; font-size: .87rem; font-weight: 650; }
+
+.account-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding-inline: 14px;
+  border: 1px solid #ffffff3c;
+  border-radius: 9px;
+  background: var(--paper);
+  color: var(--muted);
+}
+
+.account-input:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.account-input svg { flex: none; }
+.account-input input { min-width: 0; width: 100%; color: var(--ink); }
+.account-input input[type="tel"] { text-align: right; }
+.account-input input:focus-visible { outline: none; }
+.account-input input::placeholder { color: var(--muted); opacity: 1; }
+
+.account-terms {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+.account-terms input { width: 17px; height: 17px; accent-color: var(--accent); }
+.account-fields .account-submit { min-height: 52px; margin-block-start: 3px; }
+.account-submit svg, .account-meta svg { flex: none; }
+
+.account-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px 14px;
+  flex-wrap: wrap;
+  border-block-start: 1px solid var(--line);
+  padding-block-start: 8px;
+  font-size: .8rem;
+}
+
+.account-meta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-weight: 650;
+}
+
+.account-meta a:hover { text-decoration: underline; }
+
+.account-photo {
+  display: grid;
+  align-content: end;
+  min-height: 100%;
+  padding: clamp(24px, 4vw, 60px);
+  background:
+    linear-gradient(0deg, #0b0907cf, #110a051f 44%, transparent 74%),
+    #15110e url("/images/account-gym-1200.webp") center / cover no-repeat;
+}
+
+.account-photo-caption {
+  color: var(--ink);
+  font-size: clamp(2.85rem, 5.3vw, 5.2rem);
+  font-weight: 880;
+  line-height: 1.22;
+}
+
+@media (max-width: 760px) {
+  .account-showcase { grid-template-columns: minmax(0, 1fr); min-height: 0; border-radius: 17px; }
+  .account-access { gap: 17px; padding: 18px clamp(17px, 6vw, 36px) 23px; }
+  .account-photo {
+    grid-row: 1;
+    min-height: clamp(175px, 54vw, 235px);
+    padding: 18px 21px;
+    background-image:
+      linear-gradient(0deg, #0b0907c9, #110a0512 50%, transparent 74%),
+      url("/images/account-gym-640.webp");
+    background-position: center 30%;
+  }
+  .account-photo-caption { font-size: clamp(1.65rem, 6vw, 2.25rem); }
+}

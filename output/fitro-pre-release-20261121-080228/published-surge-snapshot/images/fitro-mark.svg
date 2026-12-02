@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="166 149 408 486"  focusable="false" class="fitro-runner" data-fitro-runner="">
+ <path class="fr-runner-pin" fill="#ff641f" fill-rule="evenodd" d="M370 159C270 159 190 240 190 340c0 68 33 112 70 156l110 127 112-131c39-45 69-87 69-152 0-100-81-181-181-181Zm0 44c76 0 137 61 137 137 0 49-25 84-59 124l-78 91-77-90c-34-39-59-75-59-125 0-76 61-137 136-137Z"/>
+ <g class="fr-runner-body" fill="#ff641f">
+  <circle cx="379" cy="262" r="29"/>
+  <path d="m309 292 48 11 32 35-23 33-20 38-47-15 34-68-30-9-21 18 24 37-21 17-30-48c-7-11-1-20 7-27l33-24c4-2 9-1 14 2Z"/>
+  <g class="fr-runner-arm" fill="none" stroke="#ff641f" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><path d="m356 323 46 44 45-46"/><g fill="#ff641f" stroke="none"><path d="m441 282 14 14-21 24-14-14c-3-3-2-7 1-10l10-13c3-4 7-4 10-1Zm22 12 29 27-22 25-29-27Z"/><path d="m496 326 12 11c3 3 3 7 0 10l-12 13c-3 3-7 4-10 1l-13-12Z"/></g></g>
+  <g class="fr-runner-leg-a" fill="none" stroke="#ff641f" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"><path d="m336 393 52 31-25 39"/></g>
+  <g class="fr-runner-leg-b" fill="none" stroke="#ff641f" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"><path d="m326 393-34 56-29 36"/></g>
+ </g>
+</svg>

@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+fitro-surge-export/
+next-env.d.ts
+*.tsbuildinfo
+.taste-skill/
+

@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/35qcqci_1a76s.css","style"]
+:HL["/_next/static/chunks/1b93gb1ty-h7t.css","style"]
+:HL["/fonts/estedad-arabic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/images/contact-support.webp","image",{"imageSrcSet":"/images/contact-support-560.webp 560w, /images/contact-support.webp 1000w","imageSizes":"(max-width: 680px) 280px, 410px","fetchPriority":"high"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"contact-us","h":96,"c":"$Q2"}]]
+0:{"b":"Dxap067-Ac4Qth2T3Smx-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

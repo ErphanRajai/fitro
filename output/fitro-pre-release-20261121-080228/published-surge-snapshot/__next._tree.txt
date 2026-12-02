@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/3f5lc1-0c75nj.css","style"]
+:HL["/fonts/estedad-arabic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/images/hero-900.webp","image",{"imageSrcSet":"/images/hero-420.webp 420w, /images/hero-640.webp 640w, /images/hero-900.webp 900w, /images/hero-1200.webp 1200w, /images/hero-1536.webp 1536w","imageSizes":"(max-width: 700px) max(100vw, 555px), (max-width: 900px) max(83vw, 720px), 83vw","fetchPriority":"high"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"m2erP3wR39RywJSBkVDFj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

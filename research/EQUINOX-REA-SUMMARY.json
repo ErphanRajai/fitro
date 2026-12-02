@@ -1,0 +1,41 @@
+{
+  "evidence_id": "ev_20623a871270edaeaf8f8ef78c6352e7755b68d9bc9a78fb4128f3da003087c2",
+  "provider": "rea-playwright-browser-scenario",
+  "confidence": "observed",
+  "capture_status": "complete",
+  "headings": [
+    "Black Friday Early Access",
+    "It’s Not Fitness. It’s Life.",
+    "118 Clubs Worldwide",
+    "One Membership. Limitless Potenital.",
+    "Unlimited Signature Classes",
+    "Beats ride",
+    "POWER VINYASA",
+    "Metcon3",
+    "Pilates mat",
+    "CORE6",
+    "TRUE BARRE: BALA BANGLE",
+    "PRECISION RUN",
+    "Best butt ever",
+    "Stronger",
+    "Stacked",
+    "Rounds: Pro",
+    "Elevated Experiences",
+    "Personal Training",
+    "Studio Pilates",
+    "The Spa",
+    "The Shop",
+    "Nearby Clubs"
+  ],
+  "observed_tech": {
+    "next_chunks": 72,
+    "lenis_scroll": true,
+    "videos": 0
+  },
+  "interpretation": [
+    "Full-bleed photography establishes the atmosphere before smaller interface elements.",
+    "Large headings and alternating image/text sections create a clear section rhythm.",
+    "A restrained navigation keeps finding a club and joining visible.",
+    "Translate these structural choices into Persian RTL and original Fit-ro content; do not reuse Equinox media or proprietary typography."
+  ]
+}

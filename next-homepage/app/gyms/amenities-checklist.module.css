@@ -1,0 +1,68 @@
+.field { display: grid; align-content: start; gap: 4px; min-inline-size: 0; }
+.control { position: relative; }
+.control > input[type="text"] { padding-inline-end: 38px; }
+.toggle {
+  position: absolute;
+  inset-block: 1px;
+  inset-inline-end: 1px;
+  display: grid;
+  inline-size: 36px;
+  place-items: center;
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--muted);
+}
+.toggle[aria-expanded="true"] svg { rotate: 180deg; }
+.options {
+  position: absolute;
+  z-index: 3;
+  inset: auto 0 calc(100% + 5px);
+  max-block-size: min(220px, 36dvh);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--panel);
+  box-shadow: 0 8px 18px color-mix(in srgb, var(--paper) 65%, transparent);
+}
+.field .option {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-block-size: 44px;
+  padding-inline: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.field .option input[type="checkbox"] {
+  appearance: auto;
+  flex: none;
+  inline-size: 16px;
+  block-size: 16px;
+  min-height: 0;
+  padding: 0;
+  accent-color: var(--accent);
+}
+.option:focus-within { background: color-mix(in srgb, var(--accent) 13%, var(--panel)); }
+.options p { padding: 8px; }
+.selections { display: flex; flex-wrap: wrap; gap: 4px; margin-block-start: 3px; }
+.selections li { min-inline-size: 0; max-inline-size: 100%; }
+.selections button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-block-size: 36px;
+  max-inline-size: 100%;
+  padding-inline: 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 12px;
+}
+.selections span { overflow-wrap: anywhere; }
+.selections svg { flex: none; color: var(--accent-hover); }
+@media (hover: hover) {
+  .option:hover, .selections button:hover { background: color-mix(in srgb, var(--accent) 13%, var(--panel)); }
+}

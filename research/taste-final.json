@@ -1,0 +1,3199 @@
+{
+ "url": "http://127.0.0.1:8765/homepage/",
+ "at": "2026-11-12T23:40:42.015Z",
+ "allow": [
+  "glass",
+  "gradient",
+  "shadow",
+  "hairline",
+  "eyebrow",
+  "button-fx",
+  "outlined-box",
+  "icon-cards",
+  "small-text",
+  "still-page"
+ ],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 4,
+    "css": 3,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 6302,
+     "screens": 7,
+     "words": 529,
+     "img": 9,
+     "video": 0,
+     "canvas": 0,
+     "svg": 32,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 6,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "gym-hero.jpg",
+      "tehran-map.webp",
+      "journey-strength.jpg",
+      "journey-boxing.jpg",
+      "journey-yoga.jpg",
+      "athlete.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "باشگاه بعدی‌ات را پیدا کن.",
+     "words": 5,
+     "chars": 26,
+     "lines": 2,
+     "size": 78,
+     "vw": 5.4,
+     "font": "FitroEstedad",
+     "weight": 750,
+     "tracking": -0.04,
+     "leading": 1.57,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "right",
+     "widthRatio": 0.39,
+     "top": 229,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "باشگاه بعدی‌ات را پیدا کن.",
+     "words": 5,
+     "lines": 2,
+     "size": 78,
+     "font": "FitroEstedad"
+    },
+    "headings": [
+     {
+      "text": "FITRO همه باشگاه‌ها، یک عضویت",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 31,
+      "vw": 2.2,
+      "font": "FitroEstedad",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 42,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "باشگاه بعدی‌ات را پیدا کن.",
+      "words": 5,
+      "chars": 26,
+      "lines": 2,
+      "size": 78,
+      "vw": 5.4,
+      "font": "FitroEstedad",
+      "weight": 750,
+      "tracking": -0.04,
+      "leading": 1.57,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 229,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "MOVE YOUR WAY.",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 42,
+      "vw": 2.9,
+      "font": "FitroEstedad",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 428,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "تمرین، نزدیک‌تر به تو.",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 1015,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "امروز چی تمرین می‌کنی؟",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.33,
+      "top": 1823,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "یک عضویت. آزادی انتخاب.",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.45,
+      "top": 2723,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "FITRO MEMBERSHIP",
+      "words": 2,
+      "chars": 16,
+      "lines": 2,
+      "size": 30,
+      "vw": 2.1,
+      "font": "FitroEstedad",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.05,
+      "top": 2770,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "عضویت تو، آزادی انتخاب.",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 31,
+      "vw": 2.2,
+      "font": "FitroEstedad",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 2820,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "امتیاز بگیر. به سبک خودت ورزش کن.",
+      "words": 7,
+      "chars": 33,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.34,
+      "top": 3417,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "۵۰۰",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 62,
+      "vw": 4.3,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.04,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.07,
+      "top": 3684,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "۳۵۰",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 62,
+      "vw": 4.3,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.04,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 3694,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "۶۵۰",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 62,
+      "vw": 4.3,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.04,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.07,
+      "top": 3694,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "مربی مناسب، در باشگاه نزدیک.",
+      "words": 5,
+      "chars": 28,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.44,
+      "top": 4478,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "پیش از شروع، بیشتر بدان.",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.35,
+      "top": 5149,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "جای تمرین بعدی تو کجاست؟",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.33,
+      "top": 5674,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "FITRO همه باشگاه‌ها، یک عضویت",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 31,
+      "vw": 2.2,
+      "font": "FitroEstedad",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 5915,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 16,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "FitroEstedad",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      23,
+      24,
+      27,
+      30,
+      31,
+      40,
+      42,
+      48,
+      62,
+      78
+     ],
+     "sizeCount": 21,
+     "notLoaded": [],
+     "body": {
+      "font": "FitroEstedad",
+      "size": 16,
+      "leading": 2,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 80,
+     "max": {
+      "size": 78,
+      "vw": 5.4,
+      "font": "FitroEstedad",
+      "text": "باشگاه بعدی‌ات راپیدا کن."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.09,
+     "centerShare": 0.04,
+     "smallText": 4
+    },
+    "eyebrows": [
+     {
+      "text": "بستهٔ میانه",
+      "above": "۵۰۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 18,
+      "top": 3630
+     },
+     {
+      "text": "بستهٔ پایه",
+      "above": "۳۵۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 18,
+      "top": 3640
+     },
+     {
+      "text": "بستهٔ حرفه‌ای",
+      "above": "۶۵۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 18,
+      "top": 3640
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#08090a",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.11,
+      "l": 0.04
+     },
+     "dark": true,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#f0e6de",
+       "share": 0.63
+      },
+      {
+       "color": "#fff8f2",
+       "share": 0.36
+      },
+      {
+       "color": "#ff8c42",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#121213",
+      "hsl": {
+       "h": 240,
+       "s": 0.03,
+       "l": 0.07
+      },
+      "fg": "#fff8f2"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 15,
+     "inHero": 3,
+     "radius": 14,
+     "height": 57,
+     "withShadow": 15,
+     "withGradient": 15,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "رفتن به محتوای اصلی",
+      "ورود / عضویت",
+      "باشگاهت را پیدا کن"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 2,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "header.site-header.glass → rgba(0, 0, 0, 0.18) 0px 16px 46px 0px",
+      "a.member-pass.glass → rgba(0, 0, 0, 0.28) 0px 30px 60px 0px, rgba(255, 255, 255, 0.18) 0px 1px 0px 0px"
+     ],
+     "gradients": 35,
+     "scrims": 1,
+     "gradientSamples": [
+      "div#fitro-home.fitro-page → linear-gradient(rgb(8, 9, 10) 0%, rgb(8, 9, 10) 13%, rgb(163, 62, 10) 25%, rgb(8, 9, 10) 36%, rgb(8, 9, 10) 44",
+      "div.ambient-light → radial-gradient(at 85% 35%, rgba(255, 88, 8, 0.1), rgba(0, 0, 0, 0) 44%), radial-gradient(at 0% 70%, rgba(255,",
+      "div.ambient-light.alternate → radial-gradient(at 10% 20%, rgba(255, 101, 27, 0.08), rgba(0, 0, 0, 0) 42%), radial-gradient(at 95% 85%, rgba(",
+      "header.site-header.glass → linear-gradient(135deg, rgba(255, 239, 224, 0.1), rgba(255, 239, 224, 0.016)), none"
+     ],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 31,
+     "dashed": 0,
+     "blurred": 54,
+     "roundedBoxes": 31,
+     "boxRadius": 22,
+     "squareMedia": 0,
+     "roundedMedia": 6,
+     "mediaRadius": 22,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1938
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3133
+      },
+      {
+       "count": 3,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 3609
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.79
+     }
+    ],
+    "nav": {
+     "links": 6,
+     "fixed": false,
+     "height": 88,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "fitroestedad"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 6302,
+    "margins": {
+     "left": 41,
+     "right": 40
+    },
+    "sections": [
+     {
+      "sel": "div.ambient-light",
+      "tag": "div",
+      "top": -611,
+      "height": 7562,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.ambient-light.alternate",
+      "tag": "div",
+      "top": -630,
+      "height": 7562,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.hero.glass",
+      "tag": "section",
+      "top": 130,
+      "height": 755,
+      "words": 43,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "باشگاه بعدی‌ات را",
+       "size": 78,
+       "tag": "h1"
+      },
+      "left": 41,
+      "right": 41,
+      "textLeft": 82,
+      "textRight": 136,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#discover.discovery.section-wrap",
+      "tag": "section",
+      "top": 1015,
+      "height": 678,
+      "words": 63,
+      "media": 1,
+      "middle": 58,
+      "heading": {
+       "text": "تمرین، نزدیک‌تر به تو.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sports.sports.section-wrap",
+      "tag": "section",
+      "top": 1823,
+      "height": 723,
+      "words": 31,
+      "media": 3,
+      "middle": 22,
+      "heading": {
+       "text": "امروز چی تمرین می‌کنی؟",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 41,
+      "right": 40,
+      "textLeft": 82,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#membership.membership.section-wrap",
+      "tag": "section",
+      "top": 2677,
+      "height": 611,
+      "words": 102,
+      "media": 0,
+      "middle": 160,
+      "heading": {
+       "text": "یک عضویت.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 69,
+      "right": 40,
+      "textLeft": 69,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#packages.packages.section-wrap",
+      "tag": "section",
+      "top": 3417,
+      "height": 871,
+      "words": 107,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "۳۵۰",
+       "size": 62,
+       "tag": "strong"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.coach-section.section-wrap",
+      "tag": "section",
+      "top": 4419,
+      "height": 600,
+      "words": 40,
+      "media": 1,
+      "middle": 133,
+      "heading": {
+       "text": "مربی مناسب،",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 41,
+      "right": 40,
+      "textLeft": 456,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.faq.section-wrap",
+      "tag": "section",
+      "top": 5149,
+      "height": 356,
+      "words": 111,
+      "media": 0,
+      "middle": 347,
+      "heading": {
+       "text": "پیش از شروع،",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 154,
+      "right": 40,
+      "textLeft": 154,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.closing.section-wrap",
+      "tag": "section",
+      "top": 5625,
+      "height": 162,
+      "words": 9,
+      "media": 0,
+      "middle": 591,
+      "heading": {
+       "text": "جای تمرین بعدی تو کجاست؟",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 166,
+      "right": 91,
+      "textLeft": 166,
+      "textRight": 91,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.footer.section-wrap",
+      "tag": "footer",
+      "top": 5867,
+      "height": 411,
+      "words": 57,
+      "media": 0,
+      "middle": 213,
+      "heading": {
+       "text": "FITRO",
+       "size": 31,
+       "tag": "span"
+      },
+      "left": 79,
+      "right": 79,
+      "textLeft": 79,
+      "textRight": 79,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "باشگاه بعدی‌ات را پیدا کن.",
+      "size": 78,
+      "top": 229,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 154,
+      "n": 3
+     },
+     {
+      "x": 877,
+      "n": 2
+     },
+     {
+      "x": 1129,
+      "n": 2
+     },
+     {
+      "x": 1167,
+      "n": 2
+     },
+     {
+      "x": 1185,
+      "n": 2
+     },
+     {
+      "x": 177,
+      "n": 1
+     },
+     {
+      "x": 352,
+      "n": 1
+     },
+     {
+      "x": 403,
+      "n": 1
+     },
+     {
+      "x": 745,
+      "n": 1
+     },
+     {
+      "x": 812,
+      "n": 1
+     },
+     {
+      "x": 830,
+      "n": 1
+     },
+     {
+      "x": 840,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 27,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 4,
+    "css": 3,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 5940,
+     "screens": 5.8,
+     "words": 502,
+     "img": 9,
+     "video": 0,
+     "canvas": 0,
+     "svg": 32,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 6,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "gym-hero.jpg",
+      "tehran-map.webp",
+      "journey-strength.jpg",
+      "journey-boxing.jpg",
+      "journey-yoga.jpg",
+      "athlete.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "باشگاه بعدی‌ات را پیدا کن.",
+     "words": 5,
+     "chars": 26,
+     "lines": 2,
+     "size": 64,
+     "vw": 8.3,
+     "font": "FitroEstedad",
+     "weight": 750,
+     "tracking": -0.04,
+     "leading": 1.57,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "right",
+     "widthRatio": 0.6,
+     "top": 246,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "باشگاه بعدی‌ات را پیدا کن.",
+     "words": 5,
+     "lines": 2,
+     "size": 64,
+     "font": "FitroEstedad"
+    },
+    "headings": [
+     {
+      "text": "FITRO همه باشگاه‌ها، یک عضویت",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "FitroEstedad",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.15,
+      "top": 44,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "باشگاه بعدی‌ات را پیدا کن.",
+      "words": 5,
+      "chars": 26,
+      "lines": 2,
+      "size": 64,
+      "vw": 8.3,
+      "font": "FitroEstedad",
+      "weight": 750,
+      "tracking": -0.04,
+      "leading": 1.57,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.6,
+      "top": 246,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "تمرین، نزدیک‌تر به تو.",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.33,
+      "top": 1088,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "امروز چی تمرین می‌کنی؟",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 1886,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "یک عضویت. آزادی انتخاب.",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 30,
+      "vw": 3.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.44,
+      "top": 2525,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "عضویت تو، آزادی انتخاب.",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "FitroEstedad",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.7,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 2611,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "امتیاز بگیر. به سبک خودت ورزش کن.",
+      "words": 7,
+      "chars": 33,
+      "lines": 2,
+      "size": 30,
+      "vw": 3.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.4,
+      "top": 3269,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "۵۰۰",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 49,
+      "vw": 6.4,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.04,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.1,
+      "top": 3470,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "۳۵۰",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 49,
+      "vw": 6.4,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.04,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.12,
+      "top": 3480,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "۶۵۰",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 49,
+      "vw": 6.4,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.04,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.11,
+      "top": 3480,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "مربی مناسب، در باشگاه نزدیک.",
+      "words": 5,
+      "chars": 28,
+      "lines": 2,
+      "size": 30,
+      "vw": 3.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.43,
+      "top": 4207,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "پیش از شروع، بیشتر بدان.",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 30,
+      "vw": 3.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.35,
+      "top": 4826,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "جای تمرین بعدی تو کجاست؟",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 29,
+      "vw": 3.8,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.45,
+      "top": 5340,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "FITRO همه باشگاه‌ها، یک عضویت",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "FitroEstedad",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.15,
+      "top": 5547,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 14,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "FitroEstedad",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      6,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      27,
+      29,
+      30,
+      49,
+      64
+     ],
+     "sizeCount": 19,
+     "notLoaded": [],
+     "body": {
+      "font": "FitroEstedad",
+      "size": 16,
+      "leading": 2,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 64,
+      "vw": 8.3,
+      "font": "FitroEstedad",
+      "text": "باشگاه بعدی‌ات راپیدا کن."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.09,
+     "centerShare": 0.04,
+     "smallText": 5
+    },
+    "eyebrows": [
+     {
+      "text": "بستهٔ میانه",
+      "above": "۵۰۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 18,
+      "top": 3416
+     },
+     {
+      "text": "بستهٔ پایه",
+      "above": "۳۵۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 18,
+      "top": 3426
+     },
+     {
+      "text": "بستهٔ حرفه‌ای",
+      "above": "۶۵۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 18,
+      "top": 3426
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#08090a",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.11,
+      "l": 0.04
+     },
+     "dark": true,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#f0e6de",
+       "share": 0.63
+      },
+      {
+       "color": "#fff8f2",
+       "share": 0.37
+      },
+      {
+       "color": "#ff8c42",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#121213",
+      "hsl": {
+       "h": 240,
+       "s": 0.03,
+       "l": 0.07
+      },
+      "fg": "#fff8f2"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 15,
+     "inHero": 3,
+     "radius": 14,
+     "height": 57,
+     "withShadow": 15,
+     "withGradient": 15,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "رفتن به محتوای اصلی",
+      "ورود / عضویت",
+      "باشگاهت را پیدا کن"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 2,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "header.site-header.glass → rgba(0, 0, 0, 0.18) 0px 16px 46px 0px",
+      "a.member-pass.glass → rgba(0, 0, 0, 0.28) 0px 30px 60px 0px, rgba(255, 255, 255, 0.18) 0px 1px 0px 0px"
+     ],
+     "gradients": 32,
+     "scrims": 1,
+     "gradientSamples": [
+      "div#fitro-home.fitro-page → linear-gradient(rgb(8, 9, 10) 0%, rgb(8, 9, 10) 13%, rgb(163, 62, 10) 25%, rgb(8, 9, 10) 36%, rgb(8, 9, 10) 44",
+      "div.ambient-light → radial-gradient(at 85% 35%, rgba(255, 88, 8, 0.1), rgba(0, 0, 0, 0) 44%), radial-gradient(at 0% 70%, rgba(255,",
+      "div.ambient-light.alternate → radial-gradient(at 10% 20%, rgba(255, 101, 27, 0.08), rgba(0, 0, 0, 0) 42%), radial-gradient(at 95% 85%, rgba(",
+      "header.site-header.glass → linear-gradient(135deg, rgba(255, 239, 224, 0.1), rgba(255, 239, 224, 0.016)), none"
+     ],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 28,
+     "dashed": 0,
+     "blurred": 52,
+     "roundedBoxes": 28,
+     "boxRadius": 22,
+     "squareMedia": 0,
+     "roundedMedia": 6,
+     "mediaRadius": 22,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2886
+      },
+      {
+       "count": 3,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 3403
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.73
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 88,
+     "floatingPill": true,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "fitroestedad"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 5940,
+    "margins": {
+     "left": 33,
+     "right": 32
+    },
+    "sections": [
+     {
+      "sel": "div.ambient-light",
+      "tag": "div",
+      "top": -637,
+      "height": 7127,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.ambient-light.alternate",
+      "tag": "div",
+      "top": -594,
+      "height": 7127,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.hero.glass",
+      "tag": "section",
+      "top": 130,
+      "height": 820,
+      "words": 43,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "باشگاه بعدی‌ات را",
+       "size": 64,
+       "tag": "h1"
+      },
+      "left": 33,
+      "right": 33,
+      "textLeft": 54,
+      "textRight": 82,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#discover.discovery.section-wrap",
+      "tag": "section",
+      "top": 1080,
+      "height": 676,
+      "words": 63,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "تمرین، نزدیک‌تر به تو.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sports.sports.section-wrap",
+      "tag": "section",
+      "top": 1886,
+      "height": 434,
+      "words": 18,
+      "media": 3,
+      "middle": 14,
+      "heading": {
+       "text": "امروز چی تمرین می‌کنی؟",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 33,
+      "right": 32,
+      "textLeft": 74,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#membership.membership.section-wrap",
+      "tag": "section",
+      "top": 2450,
+      "height": 689,
+      "words": 102,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "یک عضویت.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 58,
+      "right": 32,
+      "textLeft": 58,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#packages.packages.section-wrap",
+      "tag": "section",
+      "top": 3269,
+      "height": 767,
+      "words": 107,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "۳۵۰",
+       "size": 49,
+       "tag": "strong"
+      },
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.coach-section.section-wrap",
+      "tag": "section",
+      "top": 4166,
+      "height": 530,
+      "words": 40,
+      "media": 1,
+      "middle": 67,
+      "heading": {
+       "text": "مربی مناسب،",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 33,
+      "right": 32,
+      "textLeft": 137,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.faq.section-wrap",
+      "tag": "section",
+      "top": 4826,
+      "height": 356,
+      "words": 85,
+      "media": 0,
+      "middle": 125,
+      "heading": {
+       "text": "پیش از شروع،",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 57,
+      "right": 32,
+      "textLeft": 57,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.closing.section-wrap",
+      "tag": "section",
+      "top": 5302,
+      "height": 123,
+      "words": 9,
+      "media": 0,
+      "middle": 101,
+      "heading": {
+       "text": "جای تمرین بعدی تو کجاست؟",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 140,
+      "right": 65,
+      "textLeft": 140,
+      "textRight": 65,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.footer.section-wrap",
+      "tag": "footer",
+      "top": 5504,
+      "height": 411,
+      "words": 50,
+      "media": 0,
+      "middle": 57,
+      "heading": {
+       "text": "FITRO",
+       "size": 27,
+       "tag": "span"
+      },
+      "left": 63,
+      "right": 63,
+      "textLeft": 63,
+      "textRight": 63,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "باشگاه بعدی‌ات را پیدا کن.",
+      "size": 64,
+      "top": 246,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 55,
+      "n": 3
+     },
+     {
+      "x": 428,
+      "n": 3
+     },
+     {
+      "x": 567,
+      "n": 3
+     },
+     {
+      "x": 474,
+      "n": 2
+     },
+     {
+      "x": 529,
+      "n": 2
+     },
+     {
+      "x": 590,
+      "n": 2
+     },
+     {
+      "x": 65,
+      "n": 1
+     },
+     {
+      "x": 143,
+      "n": 1
+     },
+     {
+      "x": 198,
+      "n": 1
+     },
+     {
+      "x": 228,
+      "n": 1
+     },
+     {
+      "x": 361,
+      "n": 1
+     },
+     {
+      "x": 399,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 27,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 4,
+    "css": 3,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 8718,
+     "screens": 10.3,
+     "words": 507,
+     "img": 9,
+     "video": 0,
+     "canvas": 0,
+     "svg": 32,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 6,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "gym-hero.jpg",
+      "tehran-map.webp",
+      "journey-strength.jpg",
+      "journey-boxing.jpg",
+      "journey-yoga.jpg",
+      "athlete.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "باشگاه بعدی‌ات را پیدا کن.",
+     "words": 5,
+     "chars": 26,
+     "lines": 2,
+     "size": 38.2,
+     "vw": 9.8,
+     "font": "FitroEstedad",
+     "weight": 750,
+     "tracking": -0.045,
+     "leading": 1.65,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.78,
+     "top": 192,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "باشگاه بعدی‌ات را پیدا کن.",
+     "words": 5,
+     "lines": 2,
+     "size": 38.2,
+     "font": "FitroEstedad"
+    },
+    "headings": [
+     {
+      "text": "FITRO",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 25,
+      "vw": 6.4,
+      "font": "FitroEstedad",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 29,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "باشگاه بعدی‌ات را پیدا کن.",
+      "words": 5,
+      "chars": 26,
+      "lines": 2,
+      "size": 38.2,
+      "vw": 9.8,
+      "font": "FitroEstedad",
+      "weight": 750,
+      "tracking": -0.045,
+      "leading": 1.65,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 192,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "تمرین، نزدیک‌تر به تو.",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 29.3,
+      "vw": 7.5,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.65,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 902,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "امروز چی تمرین می‌کنی؟",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 29.3,
+      "vw": 7.5,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.65,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 1977,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "بدنسازی",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "FitroEstedad",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 2321,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "بوکس",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "FitroEstedad",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.25,
+      "top": 2659,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "یوگا",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "FitroEstedad",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 2997,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "یک عضویت. آزادی انتخاب.",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 29.3,
+      "vw": 7.5,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.65,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 3279,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "FITRO MEMBERSHIP",
+      "words": 2,
+      "chars": 16,
+      "lines": 2,
+      "size": 25,
+      "vw": 6.4,
+      "font": "FitroEstedad",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.17,
+      "top": 3605,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "عضویت تو، آزادی انتخاب.",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 26,
+      "vw": 6.7,
+      "font": "FitroEstedad",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.73,
+      "top": 3637,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "امتیاز بگیر. به سبک خودت ورزش کن.",
+      "words": 7,
+      "chars": 33,
+      "lines": 2,
+      "size": 29.3,
+      "vw": 7.5,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.65,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 4445,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "۳۵۰",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 58,
+      "vw": 14.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.04,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 4716,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "۳٬۵۰۰٬۰۰۰",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 27,
+      "vw": 6.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.03,
+      "leading": 1.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.3,
+      "top": 4894,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "۵۰۰",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 58,
+      "vw": 14.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.04,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.24,
+      "top": 5138,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "۵٬۰۰۰٬۰۰۰",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 27,
+      "vw": 6.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.03,
+      "leading": 1.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 5315,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "۶۵۰",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 58,
+      "vw": 14.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.04,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.25,
+      "top": 5559,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "۶٬۵۰۰٬۰۰۰",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 27,
+      "vw": 6.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.03,
+      "leading": 1.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.29,
+      "top": 5737,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "مربی مناسب، در باشگاه نزدیک.",
+      "words": 5,
+      "chars": 28,
+      "lines": 2,
+      "size": 29.3,
+      "vw": 7.5,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.65,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 6772,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "پیش از شروع، بیشتر بدان.",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 29.3,
+      "vw": 7.5,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.65,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 7242,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 23,
+      "vw": 5.9,
+      "font": "FitroEstedad",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 7524,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "+",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 23,
+      "vw": 5.9,
+      "font": "FitroEstedad",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 7608,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "+",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 23,
+      "vw": 5.9,
+      "font": "FitroEstedad",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 7692,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "+",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 23,
+      "vw": 5.9,
+      "font": "FitroEstedad",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 7776,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "جای تمرین بعدی تو کجاست؟",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "FitroEstedad",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.65,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 7927,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "FITRO",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 25,
+      "vw": 6.4,
+      "font": "FitroEstedad",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 8197,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 25,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "FitroEstedad",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      38,
+      58
+     ],
+     "sizeCount": 18,
+     "notLoaded": [],
+     "body": {
+      "font": "FitroEstedad",
+      "size": 16,
+      "leading": 2,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 58,
+      "vw": 14.9,
+      "font": "FitroEstedad",
+      "text": "۳۵۰"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.09,
+     "centerShare": 0.01,
+     "smallText": 6
+    },
+    "eyebrows": [
+     {
+      "text": "بستهٔ پایه",
+      "above": "۳۵۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 18,
+      "top": 4672
+     },
+     {
+      "text": "۳۰ روز اعتبار",
+      "above": "۳٬۵۰۰٬۰۰۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 4847
+     },
+     {
+      "text": "بستهٔ میانه",
+      "above": "۵۰۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 18,
+      "top": 5093
+     },
+     {
+      "text": "۳۰ روز اعتبار",
+      "above": "۵٬۰۰۰٬۰۰۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 5269
+     },
+     {
+      "text": "بستهٔ حرفه‌ای",
+      "above": "۶۵۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 18,
+      "top": 5515
+     },
+     {
+      "text": "۳۰ روز اعتبار",
+      "above": "۶٬۵۰۰٬۰۰۰",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 5690
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#08090a",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.11,
+      "l": 0.04
+     },
+     "dark": true,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#f0e6de",
+       "share": 0.63
+      },
+      {
+       "color": "#fff8f2",
+       "share": 0.36
+      },
+      {
+       "color": "#ff8c42",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#121213",
+      "hsl": {
+       "h": 240,
+       "s": 0.03,
+       "l": 0.07
+      },
+      "fg": "#fff8f2"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 4,
+     "radius": 14,
+     "height": 56,
+     "withShadow": 14,
+     "withGradient": 14,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "رفتن به محتوای اصلی",
+      "ورود / عضویت",
+      "باشگاهت را پیدا کن",
+      "یک عضویت، آزادی انتخاب باشگاه را پیدا کن"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 2,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "header.site-header.glass → rgba(0, 0, 0, 0.18) 0px 16px 46px 0px",
+      "a.member-pass.glass → rgba(0, 0, 0, 0.28) 0px 30px 60px 0px, rgba(255, 255, 255, 0.18) 0px 1px 0px 0px"
+     ],
+     "gradients": 43,
+     "scrims": 1,
+     "gradientSamples": [
+      "a.skip-link.glass → linear-gradient(135deg, rgba(255, 239, 224, 0.1), rgba(255, 239, 224, 0.016)), none",
+      "div#fitro-home.fitro-page → linear-gradient(rgb(8, 9, 10) 0%, rgb(8, 9, 10) 13%, rgb(163, 62, 10) 25%, rgb(8, 9, 10) 36%, rgb(8, 9, 10) 44",
+      "div.ambient-light → radial-gradient(at 85% 35%, rgba(255, 88, 8, 0.1), rgba(0, 0, 0, 0) 44%), radial-gradient(at 0% 70%, rgba(255,",
+      "div.ambient-light.alternate → radial-gradient(at 10% 20%, rgba(255, 101, 27, 0.08), rgba(0, 0, 0, 0) 42%), radial-gradient(at 95% 85%, rgba("
+     ],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 26,
+     "dashed": 0,
+     "blurred": 50,
+     "roundedBoxes": 26,
+     "boxRadius": 22,
+     "squareMedia": 0,
+     "roundedMedia": 6,
+     "mediaRadius": 20,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.77
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 72,
+     "floatingPill": true,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "fitroestedad"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 8718,
+    "margins": {
+     "left": 19,
+     "right": 18
+    },
+    "sections": [
+     {
+      "sel": "div.ambient-light",
+      "tag": "div",
+      "top": -717,
+      "height": 10462,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.ambient-light.alternate",
+      "tag": "div",
+      "top": -872,
+      "height": 10462,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.hero.glass",
+      "tag": "section",
+      "top": 98,
+      "height": 720,
+      "words": 43,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "باشگاه بعدی‌ات را",
+       "size": 38,
+       "tag": "h1"
+      },
+      "left": 19,
+      "right": 19,
+      "textLeft": 31,
+      "textRight": 43,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#discover.discovery.section-wrap",
+      "tag": "section",
+      "top": 902,
+      "height": 991,
+      "words": 63,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "تمرین، نزدیک‌تر به تو.",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sports.sports.section-wrap",
+      "tag": "section",
+      "top": 1977,
+      "height": 1218,
+      "words": 31,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "امروز چی تمرین می‌کنی؟",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 19,
+      "right": 18,
+      "textLeft": 82,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#membership.membership.section-wrap",
+      "tag": "section",
+      "top": 3279,
+      "height": 1083,
+      "words": 102,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "یک عضویت.",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 33,
+      "right": 18,
+      "textLeft": 33,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.section-heading",
+      "tag": "div",
+      "top": 4445,
+      "height": 176,
+      "words": 25,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "امتیاز بگیر.",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 71,
+      "right": 18,
+      "textLeft": 71,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.package-grid",
+      "tag": "div",
+      "top": 4645,
+      "height": 1248,
+      "words": 46,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "۳۵۰",
+       "size": 58,
+       "tag": "strong"
+      },
+      "left": 178,
+      "right": 45,
+      "textLeft": 178,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.custom-package.glass",
+      "tag": "div",
+      "top": 5911,
+      "height": 223,
+      "words": 19,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "بستهٔ خودت را بساز.",
+       "size": 21,
+       "tag": "h3"
+      },
+      "left": 59,
+      "right": 44,
+      "textLeft": 59,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.coach-section.section-wrap",
+      "tag": "section",
+      "top": 6292,
+      "height": 866,
+      "words": 40,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "مربی مناسب،",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 19,
+      "right": 18,
+      "textLeft": 24,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.faq.section-wrap",
+      "tag": "section",
+      "top": 7242,
+      "height": 583,
+      "words": 85,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "پیش از شروع،",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 41,
+      "right": 18,
+      "textLeft": 41,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.closing.section-wrap",
+      "tag": "section",
+      "top": 7894,
+      "height": 235,
+      "words": 9,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "جای تمرین بعدی تو کجاست؟",
+       "size": 27,
+       "tag": "h2"
+      },
+      "left": 160,
+      "right": 43,
+      "textLeft": 160,
+      "textRight": 43,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.footer.section-wrap",
+      "tag": "footer",
+      "top": 8169,
+      "height": 525,
+      "words": 46,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "FITRO",
+       "size": 25,
+       "tag": "span"
+      },
+      "left": 42,
+      "right": 42,
+      "textLeft": 42,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "باشگاه بعدی‌ات را پیدا کن.",
+      "size": 38,
+      "top": 192,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 207,
+      "n": 4
+     },
+     {
+      "x": 40,
+      "n": 3
+     },
+     {
+      "x": 71,
+      "n": 2
+     },
+     {
+      "x": 175,
+      "n": 2
+     },
+     {
+      "x": 221,
+      "n": 2
+     },
+     {
+      "x": 232,
+      "n": 2
+     },
+     {
+      "x": 248,
+      "n": 2
+     },
+     {
+      "x": 266,
+      "n": 2
+     },
+     {
+      "x": 24,
+      "n": 1
+     },
+     {
+      "x": 56,
+      "n": 1
+     },
+     {
+      "x": 82,
+      "n": 1
+     },
+     {
+      "x": 124,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 26,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (text #f0e6de, text #fff8f2).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "21 different font sizes (8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 22, 23, 24, 27, 30, 31, 40, 42, 48, 62, 78).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "ragged-edges",
+   "width": 1440,
+   "message": "Left-aligned text starts at 12 different lines (154px, 877px, 1129px, 1167px, 1185px, 177px, 352px); the three most used hold only 26% of it.",
+   "fix": "Pick two or three anchor lines from the grid and start every heading and paragraph on one of them.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "pill-nav",
+   "width": 768,
+   "message": "Floating rounded pill navigation.",
+   "fix": "Use a plain bar: wordmark left, a few links, one action.",
+   "alsoAt": [
+    390
+   ]
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\.taste-skill\\final\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\.taste-skill\\final\\desktop-page-01.jpg",
+    "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\.taste-skill\\final\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\.taste-skill\\final\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\.taste-skill\\final\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\.taste-skill\\final\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\.taste-skill\\final\\mobile-page-01.jpg",
+    "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\.taste-skill\\final\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

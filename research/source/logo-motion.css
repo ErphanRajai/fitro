@@ -1,0 +1,11 @@
+.fitro-logo-motion{display:block;position:relative;width:100%;height:100%;isolation:isolate;color:var(--fr-runner,#f47720)}
+.fitro-logo-motion>.fitro-logo-still{display:block;width:100%;height:100%;transition:opacity .16s ease}
+.fitro-logo-motion>.fitro-runner{position:absolute;inset:0;width:100%;height:100%;opacity:0;overflow:visible;transition:opacity .16s ease;pointer-events:none}
+.fitro-logo-motion.is-running>.fitro-logo-still{opacity:0}.fitro-logo-motion.is-running>.fitro-runner{opacity:1}
+.fr-runner-leg-a,.fr-runner-leg-b{transform-origin:330px 393px}.fr-runner-arm{transform-origin:356px 323px}
+.fitro-logo-motion.is-running .fr-runner-leg-a{animation:fr-run-leg-a 1.5s ease-in-out infinite}.fitro-logo-motion.is-running .fr-runner-leg-b{animation:fr-run-leg-b 1.5s ease-in-out infinite}.fitro-logo-motion.is-running .fr-runner-arm{animation:fr-run-arm 1.5s ease-in-out infinite}.fitro-logo-motion.is-running .fr-runner-body{animation:fr-run-bob .75s ease-in-out infinite}
+@keyframes fr-run-leg-a{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(16deg)}}@keyframes fr-run-leg-b{0%,100%{transform:rotate(15deg)}50%{transform:rotate(-12deg)}}@keyframes fr-run-arm{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(7deg)}}@keyframes fr-run-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.fitro-logo-motion *{animation:none!important;transition:none!important}.fitro-logo-motion>.fitro-logo-still{opacity:1!important}.fitro-logo-motion>.fitro-runner{opacity:0!important}}
+
+body.fitro-ui-custom-header .fitro-ui-header .fitro-ui-brand__mark>.fitro-logo-motion{width:var(--fr-logo-height)!important;height:var(--fr-logo-height)!important;min-width:0;min-height:0}
+body.fitro-ui-custom-header .fitro-ui-header .fitro-logo-still>img.fitro-ui-logo__img{display:block!important;position:static!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;margin:0!important;padding:0!important;transform:none!important}

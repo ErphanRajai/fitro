@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/35qcqci_1a76s.css","style"]
+:HL["/_next/static/chunks/1b93gb1ty-h7t.css","style"]
+:HL["/_next/static/chunks/0j2u535ss8jso.css","style"]
+:HL["/fonts/estedad-arabic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/images/journal-start-1200.webp","image",{"imageSrcSet":"/images/journal-start-640.webp 640w, /images/journal-start-1200.webp 1200w","imageSizes":"(max-width: 620px) 92vw, (max-width: 1320px) 55vw, 740px","fetchPriority":"high"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
+0:{"b":"Dxap067-Ac4Qth2T3Smx-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,106 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#08090a"><meta name="description" content="با فیت‌رو باشگاه مناسب خودت را در تهران پیدا کن؛ رشته، محله و شرایط پذیرش را بررسی کن و بستهٔ امتیاز بگیر."><title>فیت‌رو | باشگاه بعدی‌ات را پیدا کن</title><link rel="icon" href="assets/fitro-mark.svg" type="image/svg+xml"><link rel="icon" href="assets/fitro-running-pin-still.webp" type="image/webp"><link rel="preload" href="assets/estedad-arabic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="styles.css"><script defer src="assets/gsap.min.js"></script><script defer src="assets/walker-core.js"></script><script defer src="app.js"></script></head><body>
+<a class="skip-link glass" href="#fitro-main">رفتن به محتوای اصلی</a>
+<div class="fitro-page" id="fitro-home">
+  <div class="ambient" aria-hidden="true"><div class="ambient-light"></div><div class="ambient-light alternate"></div></div>
+  <header class="site-header glass">
+    <a class="brand" href="https://www.fit-ro.com/" aria-label="فیت‌رو، صفحهٔ اصلی"><picture><source media="(prefers-reduced-motion: reduce)" type="image/webp" srcset="assets/fitro-running-pin-still.webp"><source type="image/webp" srcset="assets/fitro-running-pin.webp"><img src="assets/fitro-mark.svg" alt="" width="50" height="50"></picture><span>FITRO<small>همه باشگاه‌ها، یک عضویت</small></span></a>
+    <nav class="desktop-nav" aria-label="منوی اصلی">
+      <a href="#discover">باشگاه‌ها</a><a href="#membership">چطور کار می‌کند؟</a><a href="#packages">بسته‌های امتیاز</a><a href="https://www.fit-ro.com/coaches/">مربیان</a>
+    </nav>
+    <div class="header-actions"><a class="button glass button-small" href="https://www.fit-ro.com/my-account/">ورود / عضویت<svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></a><button class="icon-button glass menu-toggle" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobile-menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button></div>
+  </header>
+  <nav id="mobile-menu" class="mobile-menu glass" aria-label="منوی موبایل" hidden><a href="#discover">پیداکردن باشگاه</a><a href="#sports">رشته‌های ورزشی</a><a href="#membership">چطور کار می‌کند؟</a><a href="#packages">بسته‌های امتیاز</a><a href="https://www.fit-ro.com/coaches/">مربیان</a></nav>
+  <main id="fitro-main">
+    <section class="hero photo-section" aria-labelledby="hero-title">
+      <img class="hero-photo section-photo" src="assets/model-hero-3200.webp" srcset="assets/model-hero-960.webp 960w, assets/model-hero-1600.webp 1600w, assets/model-hero-3200.webp 3200w" sizes="(max-width:650px) 100vw, 60vw" width="3200" height="4000" alt="پرترهٔ ورزشی؛ بدنساز در باشگاه" fetchpriority="high">
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="hero-title">باشگاه بعدی‌ات را<br>پیدا کن.</h1>
+        <p>نزدیک خانه، کنار محل کار یا در مسیر هر روزت.<br>با فیت‌رو، انتخاب جای تمرین با توست.</p>
+        <a class="button glass button-primary" href="#discover">باشگاهت را پیدا کن<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="hero-bottom"><a href="#membership" class="hero-note glass"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg><span>یک عضویت، آزادی انتخاب<small>باشگاه را پیدا کن؛ بعد امتیاز بگیر.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><span class="hero-location glass"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>شروع از تهران</span></div>
+      <div class="hero-wordmark" aria-hidden="true">MOVE YOUR WAY.</div>
+    </section>
+    <section class="discovery section-wrap" id="discover" aria-labelledby="discover-title">
+      <div class="section-heading"><h2 id="discover-title">تمرین، نزدیک‌تر به تو.</h2><p>محله و رشته‌ات را انتخاب کن.<br>باشگاه‌ها و شرایط پذیرش را روی نقشه ببین.</p></div>
+      <div class="discovery-grid">
+        <form class="discovery-form glass" action="https://www.fit-ro.com/gyms/" method="get">
+          <input type="hidden" name="gx_city" value="تهران"><input type="hidden" name="gx_status" value="active"><input type="hidden" name="gx_view" value="grid">
+          <h3>کجا ورزش کنیم؟</h3>
+          <label class="field glass"><span>باشگاه یا محله</span><span class="input-line"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input type="search" name="gx_q" placeholder="مثلاً ونک یا نام باشگاه" maxlength="100"></span></label>
+          <label class="field glass"><span>رشتهٔ ورزشی</span><select name="sport" id="sport-select"><option value="">همهٔ رشته‌ها</option><option value="بدنسازی">بدنسازی</option><option value="بوکس">بوکس</option><option value="یوگا">یوگا</option><option value="کراس فیت">کراس فیت</option><option value="استخر">استخر</option><option value="پدل">پدل</option></select></label>
+          <div class="neighborhoods" aria-label="محله‌های پیشنهادی"><button class="chip glass" type="button" data-neighborhood="ونک" aria-pressed="false">ونک</button><button class="chip glass" type="button" data-neighborhood="سعادت‌آباد" aria-pressed="false">سعادت‌آباد</button><button class="chip glass" type="button" data-neighborhood="صادقیه" aria-pressed="false">صادقیه</button></div>
+          <button class="button glass button-primary" type="submit">پیداکردن باشگاه<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p class="form-note">امتیاز هر ورود، سانس‌ها و شرایط پذیرش را پیش از انتخاب در صفحهٔ باشگاه بررسی کن.</p>
+        </form>
+        <a class="map-panel glass" href="https://www.fit-ro.com/gyms/?gx_city=تهران&amp;gx_status=active&amp;gx_view=map" aria-label="مشاهدهٔ باشگاه‌های تهران روی نقشه">
+          <img src="assets/tehran-map.webp" alt="نقشهٔ تهران" width="1024" height="768" loading="lazy">
+          <span class="map-city glass"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>تهران</span>
+          <span class="map-caption glass"><span>محلهٔ تو، تمرین بعدی تو<small>باشگاه‌ها را روی نقشه پیدا کن.</small></span><span class="round-button glass"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></span>
+        </a>
+      </div><p class="map-credit" dir="ltr">Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</p>
+    </section>
+    <section class="sports section-wrap photo-section" id="sports" aria-labelledby="sports-title">
+<div class="sport-backdrops" aria-hidden="true"><img class="section-photo is-active" src="assets/model-strength-3200.webp" srcset="assets/model-strength-960.webp 960w, assets/model-strength-1600.webp 1600w, assets/model-strength-3200.webp 3200w" sizes="(max-width:650px) 100vw, 60vw" width="3200" height="4800" alt="پرترهٔ ورزشی؛ ورزشکار با لباس تمرین مشکی" data-scene-photo="0" loading="lazy"><img class="section-photo" src="assets/model-boxing-3200.webp" srcset="assets/model-boxing-960.webp 960w, assets/model-boxing-1600.webp 1600w, assets/model-boxing-3200.webp 3200w" sizes="(max-width:650px) 100vw, 60vw" width="3200" height="4800" alt="پرترهٔ یک بوکسور در رینگ" data-scene-photo="1" loading="lazy"><img class="section-photo" src="assets/model-flow-2667.webp" srcset="assets/model-flow-960.webp 960w, assets/model-flow-1600.webp 1600w, assets/model-flow-2667.webp 2667w" sizes="(max-width:650px) 100vw, 60vw" width="2667" height="4000" alt="پرترهٔ ورزشی با لباس تمرین" data-scene-photo="2" loading="lazy"></div>
+      <div class="section-heading"><h2 id="sports-title">امروز چی تمرین می‌کنی؟</h2><a class="text-link" href="https://www.fit-ro.com/gyms/">دیدن همهٔ رشته‌ها<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      <div class="sports-grid">
+        <a data-sport-scene="0" class="sport-card glass is-active" href="https://www.fit-ro.com/gyms/?gx_city=تهران&amp;gx_status=active&amp;gx_q=بدنسازی"><div class="sport-caption glass"><div><h3>بدنسازی</h3><p>قدرت، با ریتم خودت.</p></div><span class="round-button glass"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a>
+        <a data-sport-scene="1" class="sport-card glass" href="https://www.fit-ro.com/gyms/?gx_city=تهران&amp;gx_status=active&amp;gx_q=بوکس"><div class="sport-caption glass"><div><h3>بوکس</h3><p>انرژی‌ات را آزاد کن.</p></div><span class="round-button glass"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a>
+        <a data-sport-scene="2" class="sport-card glass" href="https://www.fit-ro.com/gyms/?gx_city=تهران&amp;gx_status=active&amp;gx_q=یوگا"><div class="sport-caption glass"><div><h3>یوگا</h3><p>یک نفس، نزدیک‌تر به خودت.</p></div><span class="round-button glass"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a>
+      </div>
+      <div class="more-sports"><span>انتخاب‌های بیشتر برای تو</span><a class="chip glass" href="https://www.fit-ro.com/gyms/?gx_q=کراس%20فیت">کراس فیت</a><a class="chip glass" href="https://www.fit-ro.com/gyms/?gx_q=استخر">استخر</a><a class="chip glass" href="https://www.fit-ro.com/gyms/?gx_q=پدل">پدل</a></div>
+    </section>
+    <section class="membership section-wrap photo-section" id="membership" aria-labelledby="membership-title">
+<img class="section-photo" src="assets/model-membership-3200.webp" srcset="assets/model-membership-960.webp 960w, assets/model-membership-1600.webp 1600w, assets/model-membership-3200.webp 3200w" sizes="(max-width:650px) 100vw, 60vw" width="3200" height="4000" alt="پرترهٔ استودیویی ورزشکار" loading="lazy">
+      <div class="membership-intro"><h2 id="membership-title">یک عضویت.<br>آزادی انتخاب.</h2><p>برنامهٔ زندگی عوض می‌شود؛ جای تمرینت هم می‌تواند.<br>باشگاه را انتخاب کن، امتیاز بگیر و ورودت را تأیید کن.</p><a class="text-link" href="https://www.fit-ro.com/my-account/">حساب و عضویت من<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      <div class="pass-stage">
+        <div class="pass-shadow glass" aria-hidden="true"></div>
+        <a href="https://www.fit-ro.com/my-account/" class="member-pass glass" aria-label="ورود برای مشاهدهٔ کارت عضویت من">
+          <div class="pass-top"><span dir="ltr">FITRO<span class="pass-label">MEMBERSHIP</span></span><img src="assets/fitro-running-pin-still.webp" alt="" width="76" height="76"></div>
+          <p>عضویت تو،<br>آزادی انتخاب.</p>
+          <div class="pass-bottom"><span>کارت عضویت فیت‌رو</span><span dir="ltr">MORE THAN A GYM</span></div>
+        </a>
+      </div>
+      <ol class="journey-list">
+        <li class="glass"><span class="step-number glass">۱</span><div><h3>باشگاهت را پیدا کن</h3><p>محله، امکانات و سانس پذیرش را ببین؛ جایی را انتخاب کن که به برنامه‌ات می‌خورد.</p></div></li>
+        <li class="glass"><span class="step-number glass">۲</span><div><h3>به اندازهٔ برنامه‌ات امتیاز بگیر</h3><p>امتیاز هر ورود را در صفحهٔ باشگاه ببین؛ بعد بستهٔ مناسب خودت را انتخاب کن.</p></div></li>
+        <li class="glass"><span class="step-number glass">۳</span><div><h3>ورودت را تأیید کن</h3><p>QR پذیرش را اسکن کن یا QR شخصی‌ات را به مسئول مجاز نشان بده؛ روش فعال را از باشگاه بپرس.</p></div></li>
+      </ol>
+    </section>
+    <section class="packages section-wrap" id="packages" aria-labelledby="packages-title">
+      <div class="section-heading"><h2 id="packages-title">امتیاز بگیر.<br>به سبک خودت ورزش کن.</h2><p>هر بسته، اعتبار و تاریخ انقضای خودش را دارد.<br>بسته‌های آماده از روز خرید ۳۰ روز اعتبار دارند.</p></div>
+      <div class="package-grid">
+        <article class="package glass"><h3>بستهٔ پایه</h3><div class="points"><strong>۳۵۰</strong><span>امتیاز</span></div><p>برای برنامهٔ تمرینی خودت</p><div class="package-validity"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>۳۰ روز اعتبار</div><div class="price"><strong>۳٬۵۰۰٬۰۰۰</strong><span>تومان</span></div><a class="button glass" href="https://www.fit-ro.com/shop/">انتخاب بسته<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
+        <article class="package glass package-featured"><h3>بستهٔ میانه</h3><div class="points"><strong>۵۰۰</strong><span>امتیاز</span></div><p>انتخاب بیشتر برای تمرین‌های تو</p><div class="package-validity"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>۳۰ روز اعتبار</div><div class="price"><strong>۵٬۰۰۰٬۰۰۰</strong><span>تومان</span></div><a class="button glass button-primary" href="https://www.fit-ro.com/shop/">انتخاب بسته<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
+        <article class="package glass"><h3>بستهٔ حرفه‌ای</h3><div class="points"><strong>۶۵۰</strong><span>امتیاز</span></div><p>امتیاز بیشتر، انتخاب‌های بیشتر</p><div class="package-validity"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>۳۰ روز اعتبار</div><div class="price"><strong>۶٬۵۰۰٬۰۰۰</strong><span>تومان</span></div><a class="button glass" href="https://www.fit-ro.com/shop/">انتخاب بسته<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
+      </div>
+      <div class="custom-package glass"><div><h3>بستهٔ خودت را بساز.</h3><p>تعداد امتیاز و مدت اعتبار را متناسب با برنامه‌ات انتخاب کن.</p></div><a class="button glass" href="https://www.fit-ro.com/shop/">ساخت بستهٔ دلخواه<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      <p class="package-note">تعرفهٔ ورود هر باشگاه متفاوت است. قیمت و شرایط نهایی را پیش از پرداخت در صفحهٔ بسته بررسی کن.</p>
+    </section>
+    <section class="coach-section section-wrap photo-section" aria-labelledby="coaches-title">
+      <img class="section-photo" src="assets/model-coach-2763.webp" srcset="assets/model-coach-960.webp 960w, assets/model-coach-1600.webp 1600w, assets/model-coach-2763.webp 2763w" sizes="(max-width:650px) 100vw, 60vw" width="2763" height="3850" alt="پرترهٔ ورزشی در باشگاه" loading="lazy">
+      <div class="coach-copy glass"><h2 id="coaches-title">مربی مناسب،<br>در باشگاه نزدیک.</h2><p>تخصص مربی، باشگاه محل فعالیت و ساعت حضورش را کنار هم ببین. شروع یک برنامهٔ تازه، با شناخت بیشتر.</p><a class="button glass" href="https://www.fit-ro.com/coaches/">پیداکردن مربی<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://www.fit-ro.com/contact-us/" class="partner-callout glass"><svg class="icon" aria-hidden="true"><use href="#i-gym"/></svg><span>باشگاه دارید؟<small>برای همکاری با فیت‌رو در ارتباط باشیم.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    </section>
+    <section class="faq section-wrap" aria-labelledby="faq-title"><div class="faq-intro"><h2 id="faq-title">پیش از شروع،<br>بیشتر بدان.</h2><p>از اولین انتخاب تا اولین تمرین،<br>کنار تو هستیم.</p><a class="text-link" href="https://www.fit-ro.com/contact-us/">ارتباط با پشتیبانی<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      <div class="faq-list">
+        <details class="glass" name="fitro-faq"><summary>اول باشگاه انتخاب کنم یا امتیاز بخرم؟<span aria-hidden="true">+</span></summary><p>اول باشگاه و سانس مناسب را پیدا کن. امتیاز هر بار ورود را در صفحهٔ باشگاه ببین و بعد بسته‌ای متناسب با برنامه‌ات بخر.</p></details>
+        <details class="glass" name="fitro-faq"><summary>امتیازهای من تاریخ انقضا دارند؟<span aria-hidden="true">+</span></summary><p>بله. هر بسته تاریخ اعتبار خودش را دارد. بسته‌های آماده ۳۰ روز اعتبار دارند؛ شرایط بستهٔ سفارشی را پیش از خرید بررسی کن.</p></details>
+        <details class="glass" name="fitro-faq"><summary>با کارت عضویت وارد باشگاه می‌شوم؟<span aria-hidden="true">+</span></summary><p>کارت، شناسهٔ عضویت توست. برای ثبت ورود، طبق روش فعال باشگاه، QR پذیرش را اسکن کن یا QR شخصی‌ات را به مسئول مجاز نشان بده و تأیید نهایی را انجام بده.</p></details>
+        <details class="glass" name="fitro-faq"><summary>فیت‌رو از کجا شروع کرده؟<span aria-hidden="true">+</span></summary><p>شروع فعالیت فیت‌رو از تهران است. باشگاه‌های قابل استفاده و شرایط پذیرش هرکدام را در فهرست باشگاه‌ها ببین.</p></details>
+      </div>
+    </section>
+    <section class="closing section-wrap"><div class="closing-panel glass"><h2>جای تمرین بعدی تو کجاست؟</h2><a class="button glass button-primary" href="#discover">باشگاهت را پیدا کن<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></section>
+  </main>
+  <footer class="footer section-wrap glass">
+    <div class="footer-top"><a class="brand" href="https://www.fit-ro.com/"><picture><source media="(prefers-reduced-motion: reduce)" type="image/webp" srcset="assets/fitro-running-pin-still.webp"><source type="image/webp" srcset="assets/fitro-running-pin.webp"><img src="assets/fitro-mark.svg" alt="" width="56" height="56"></picture><span>FITRO<small>همه باشگاه‌ها، یک عضویت</small></span></a><p>با فیت‌رو، باشگاه بعدیت رو پیدا کن.</p><a class="support-link" href="tel:02191096491"><span>تلفن پشتیبانی</span><b dir="ltr">021 9109 6491</b></a></div>
+    <div class="footer-links"><nav aria-label="کشف فیت‌رو"><a href="https://www.fit-ro.com/gyms/">پیداکردن باشگاه</a><a href="https://www.fit-ro.com/gyms/?gx_view=map">باشگاه‌ها روی نقشه</a><a href="https://www.fit-ro.com/shop/">بسته‌های امتیاز</a><a href="https://www.fit-ro.com/coaches/">مربیان</a></nav><nav aria-label="درباره و راهنما"><a href="https://www.fit-ro.com/about-us/">دربارهٔ فیت‌رو</a><a href="https://www.fit-ro.com/blog/">مجلهٔ فیت‌رو</a><a href="https://www.fit-ro.com/contact-us/">تماس با ما</a><a href="https://www.fit-ro.com/my-account/">حساب من</a></nav><div class="office"><p>تهران، ایرانمال، طبقهٔ G1، واحد rb301، دفتر شمارهٔ ۲۱</p><a href="https://www.instagram.com/fitro_co/" target="_blank" rel="noopener">اینستاگرام فیت‌رو<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+    <div class="footer-bottom"><span>© ۱۴۰۵ فیت‌رو · ره آوران ورزش پویا</span><button class="text-link" data-motion-toggle type="button" aria-pressed="false">توقف حرکت<svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg></button><details class="photo-credits"><summary>منابع تصاویر</summary><p dir="ltr">Fitness portraits: <a href="https://www.pexels.com/photo/muscular-man-posing-in-gym-with-confidence-31329760/">Foad Shariyati</a>, <a href="https://www.pexels.com/photo/powerful-female-athlete-posing-in-gym-setting-32560027/">Jyron Barclay</a>, <a href="https://www.pexels.com/photo/muscular-man-with-tattoos-14898708/">Alexa Popovich</a>, <a href="https://www.pexels.com/photo/athletic-woman-posing-in-sunlit-gym-outfit-29138818/">Pedro Furtado</a>, <a href="https://www.pexels.com/photo/topless-muscular-man-portrait-20337692/">Jaime Blanchart</a>, <a href="https://www.pexels.com/photo/athletic-woman-posing-confidently-in-gym-setting-35649991/">Achi Murusidze</a> / <a href="https://www.pexels.com/license/">Pexels License</a>. Character artwork adapted from Fit-ro.</p></details></div>
+  </footer>
+  <div class="scroll-companion" aria-hidden="true"><div class="walker-track"></div><svg class="walker-figure" viewBox="-15 -18 100 124"><g data-walker-art></g></svg></div>
+  <button class="motion-control glass" type="button" data-motion-toggle aria-label="توقف حرکت پس‌زمینه و آدمک" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg></button>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M6 15h5"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18"/></symbol><symbol id="i-gym" viewBox="0 0 24 24"><path d="M3 8v8m4-11v14m10-14v14m4-11v8M7 12h10"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="m8 4 12 8-12 8Z"/></symbol></svg>
+</div>
+
+
+</body></html>

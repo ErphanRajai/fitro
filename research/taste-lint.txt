@@ -1,0 +1,31 @@
+TASTESKILL · LINT   5 file(s)
+
+FAIL
+  [gradient] Gradient fill. Use a flat colour or a real image (a neutral scrim over a photo is the one exception).  (11×)
+      homepage/styles.css:8  linear-gradient(
+      homepage/styles.css:24  linear-gradient(
+      homepage/styles.css:26  radial-gradient(
+      homepage/styles.css:27  radial-gradient(
+      homepage/styles.css:40  linear-gradient(
+      homepage/styles.css:51  linear-gradient(
+      … 5 more
+  [shadow] Shadow. Elements at rest carry none; only real overlays (menu, dialog, sticky bar) may.  (3×)
+      homepage/styles.css:24  box-shadow:
+      homepage/styles.css:31  box-shadow:
+      homepage/styles.css:102  box-shadow:
+
+WARN
+  [copy] Stock marketing phrase. Say the specific thing the product does.  (2×)
+      homepage/home-content.html:59  MORE THAN A
+      homepage/index.html:59  MORE THAN A
+  [h-screen] 100vh jumps on mobile. Use 100svh / 100dvh.  (1×)
+      homepage/styles.css:8  height:100vh
+  [outlined-box] A 1px outlined box. Prefer a filled surface or no box.  (1×)
+      homepage/styles.css:24  border:1px solid
+  [glass] Backdrop blur. One sticky bar at most; glass cards are a tell.  (3×)
+      homepage/styles.css:24  backdrop-filter:
+      homepage/styles.css:102  backdrop-filter:
+      homepage/styles.css:202  backdrop-filter:
+
+RESULT: 14 FAIL, 7 WARN — fix the FAILs before rendering.
+Interface fragments marked data-ui keep their own borders and shadows. Any other line that must keep a flagged pattern for a real reason can carry the comment taste-skill-ignore.

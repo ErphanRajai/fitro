@@ -1,0 +1,6 @@
+.playwright-cli/
+.playwright-mcp/
+.taste-skill/
+.env
+.env.*
+!.env.example

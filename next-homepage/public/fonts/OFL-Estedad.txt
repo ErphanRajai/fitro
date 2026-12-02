@@ -1,0 +1,8 @@
+Estedad font — Copyright (c) The Estedad Project Authors (https://github.com/aminabedi68/Estedad)
+Files: Estedad-arabic.woff2, Estedad-latin.woff2 (variable weight 100–900, Google Fonts subsets).
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+The full license text is available at: https://openfontlicense.org/open-font-license-official-text/
+
+Summary: the font may be used, studied, modified and redistributed freely, including
+bundled with software, provided it is not sold by itself and this notice is kept.

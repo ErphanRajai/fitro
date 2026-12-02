@@ -1,0 +1,3172 @@
+{
+ "url": "http://127.0.0.1:3101/",
+ "at": "2026-11-20T14:27:14.236Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.23,
+    0.84,
+    1,
+    0.79,
+    0.58
+   ],
+   "motion": {
+    "elements": 12,
+    "css": 4,
+    "transitions": 4,
+    "scripted": 4,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 4082,
+     "screens": 4.5,
+     "words": 301,
+     "img": 26,
+     "video": 0,
+     "canvas": 0,
+     "svg": 23,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 18,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "hero-1200.webp",
+      "strength-900.webp",
+      "swimming-900.webp",
+      "boxing-900.webp",
+      "yoga-900.webp",
+      "padel-900.webp",
+      "strength-900.webp",
+      "swimming-900.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "باشگاه مناسب خودت رو پیدا کن.",
+     "words": 6,
+     "chars": 29,
+     "lines": 2,
+     "size": 67.7,
+     "vw": 4.7,
+     "font": "Estedad",
+     "weight": 820,
+     "tracking": -0.065,
+     "leading": 1.36,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "right",
+     "widthRatio": 0.39,
+     "top": 171,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "باشگاه مناسب خودت رو پیدا کن.",
+     "words": 6,
+     "lines": 2,
+     "size": 67.7,
+     "font": "Estedad"
+    },
+    "headings": [
+     {
+      "text": "FITRO",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 29,
+      "vw": 2,
+      "font": "Arial",
+      "weight": 850,
+      "tracking": -0.065,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.1,
+      "top": 17,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "باشگاه مناسب خودت رو پیدا کن.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 67.7,
+      "vw": 4.7,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.065,
+      "leading": 1.36,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 171,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "به سبک خودت تمرین کن",
+      "words": 5,
+      "chars": 20,
+      "lines": 1,
+      "size": 41,
+      "vw": 2.8,
+      "font": "Estedad",
+      "weight": 810,
+      "tracking": -0.052,
+      "leading": 1.4,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.29,
+      "top": 721,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "بدنسازی",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.12,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بوکس",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.11,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "یوگا",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.1,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "کراس‌فیت",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "پدل",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.1,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بدنسازی",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.12,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بوکس",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.11,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "یوگا",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.1,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "کراس‌فیت",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "پدل",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.1,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بدنسازی",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.12,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بوکس",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.11,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "یوگا",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.1,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "کراس‌فیت",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "پدل",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.1,
+      "top": 1174,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "شنا",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.1,
+      "top": 1180,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "شنا",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.1,
+      "top": 1180,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "شنا",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.1,
+      "top": 1180,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "باشگاهت رو پیدا کن",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 90.7,
+      "vw": 6.3,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.063,
+      "leading": 1.42,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 1809,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "بستهٔ امتیاز بگیر",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 90.7,
+      "vw": 6.3,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.063,
+      "leading": 1.42,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 1843,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "ورودت رو ثبت کن",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 90.7,
+      "vw": 6.3,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.063,
+      "leading": 1.42,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 1859,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "امتیاز بگیر. به سبک فیت‌رو ورزش کن.",
+      "words": 7,
+      "chars": 35,
+      "lines": 2,
+      "size": 41,
+      "vw": 2.8,
+      "font": "Estedad",
+      "weight": 810,
+      "tracking": -0.052,
+      "leading": 1.4,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.35,
+      "top": 3536,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "FITRO",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 29,
+      "vw": 2,
+      "font": "Arial",
+      "weight": 850,
+      "tracking": -0.065,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.1,
+      "top": 4011,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 26,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 3,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Estedad",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.04,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      22,
+      24,
+      29,
+      41,
+      52,
+      68,
+      91
+     ],
+     "sizeCount": 15,
+     "notLoaded": [],
+     "body": {
+      "font": "Estedad",
+      "size": 16,
+      "leading": 1.95,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 12.4
+     },
+     "measureChars": 61,
+     "max": {
+      "size": 90.7,
+      "vw": 6.3,
+      "font": "Estedad",
+      "text": "باشگاهت رو پیدا کن"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.04,
+     "centerShare": 0.22,
+     "smallText": 2
+    },
+    "eyebrows": [
+     {
+      "text": "بسته‌های امتیاز فیت‌رو",
+      "above": "امتیاز بگیر. به سبک فیت‌رو ورزش کن.",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 3499
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0c0d0e",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#151618",
+       "top": 851,
+       "hsl": {
+        "h": 220,
+        "s": 0.07,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#101214",
+       "top": 1462,
+       "hsl": {
+        "h": 210,
+        "s": 0.11,
+        "l": 0.07
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#e2ded9",
+       "share": 0.24
+      },
+      {
+       "color": "#f8f6f2",
+       "share": 0.18
+      },
+      {
+       "color": "#e6e4e1",
+       "share": 0.12
+      },
+      {
+       "color": "#e2dfdb",
+       "share": 0.11
+      },
+      {
+       "color": "#b9b8b8",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#ff773f",
+      "hsl": {
+       "h": 18,
+       "s": 1,
+       "l": 0.62
+      },
+      "fg": "#1a110d"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 6,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 5,
+     "withGradient": 4,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "رفتن به محتوای اصلی",
+      "ورود / ثبت‌نام",
+      "جست‌وجو",
+      "شهر",
+      "امکانات"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 7,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "form.search-bar.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -",
+      "button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -",
+      "button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -",
+      "button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -"
+     ],
+     "gradients": 2,
+     "scrims": 2,
+     "gradientSamples": [
+      "span.member-card-face.member-card-front → radial-gradient(at 100% 0px, rgba(121, 83, 56, 0.404), rgba(0, 0, 0, 0) 64%), repeating-linear-gradient(125deg",
+      "span#member-card-back.member-card-face.member-card-back → radial-gradient(at 0px 0px, rgba(115, 82, 58, 0.5), rgba(0, 0, 0, 0) 67%), linear-gradient(0deg, rgba(255, 255"
+     ],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 3,
+     "dashed": 0,
+     "blurred": 8,
+     "roundedBoxes": 21,
+     "boxRadius": 22,
+     "squareMedia": 3,
+     "roundedMedia": 18,
+     "mediaRadius": 22,
+     "textShadow": 12,
+     "cardRows": [
+      {
+       "count": 15,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 865
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.56
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 76,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "estedad"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 4082,
+    "margins": {
+     "left": 64,
+     "right": 100
+    },
+    "sections": [
+     {
+      "sel": "section.hero.relative",
+      "tag": "section",
+      "top": 76,
+      "height": 605,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "باشگاه مناسب",
+       "size": 68,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 100,
+      "textLeft": 865,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#discover.discover",
+      "tag": "section",
+      "top": 721,
+      "height": 665,
+      "words": 25,
+      "media": 18,
+      "middle": 4877,
+      "heading": {
+       "text": "شنا",
+       "size": 52,
+       "tag": "strong"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 64,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#how.steps-scene",
+      "tag": "section",
+      "top": 1462,
+      "height": 1854,
+      "words": 15,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "باشگاهت رو پیدا کن",
+       "size": 91,
+       "tag": "h3"
+      },
+      "left": 351,
+      "right": 351,
+      "textLeft": 351,
+      "textRight": 351,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "section#points.membership.relative",
+      "tag": "section",
+      "top": 3364,
+      "height": 596,
+      "words": 90,
+      "media": 0,
+      "middle": 223,
+      "heading": {
+       "text": "امتیاز بگیر.",
+       "size": 41,
+       "tag": "h2"
+      },
+      "left": 170,
+      "right": 151,
+      "textLeft": 187,
+      "textRight": 151,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "باشگاه مناسب خودت رو پیدا کن.",
+      "size": 68,
+      "top": 171,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 862,
+      "n": 2
+     },
+     {
+      "x": 803,
+      "n": 1
+     },
+     {
+      "x": 924,
+      "n": 1
+     },
+     {
+      "x": 935,
+      "n": 1
+     },
+     {
+      "x": 977,
+      "n": 1
+     },
+     {
+      "x": 1089,
+      "n": 1
+     },
+     {
+      "x": 1106,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 8,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.06,
+    "voidBox": {
+     "x": 240,
+     "y": 720,
+     "w": 660,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.52,
+    0.88,
+    0.99,
+    0.66
+   ],
+   "motion": {
+    "elements": 12,
+    "css": 4,
+    "transitions": 4,
+    "scripted": 4,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 3963,
+     "screens": 3.9,
+     "words": 301,
+     "img": 26,
+     "video": 0,
+     "canvas": 0,
+     "svg": 23,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 18,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "hero-900.webp",
+      "strength-640.webp",
+      "swimming-640.webp",
+      "boxing-640.webp",
+      "yoga-640.webp",
+      "padel-640.webp",
+      "strength-640.webp",
+      "swimming-640.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "باشگاه مناسب خودت رو پیدا کن.",
+     "words": 6,
+     "chars": 29,
+     "lines": 2,
+     "size": 45,
+     "vw": 5.9,
+     "font": "Estedad",
+     "weight": 820,
+     "tracking": -0.065,
+     "leading": 1.36,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "right",
+     "widthRatio": 0.72,
+     "top": 136,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "باشگاه مناسب خودت رو پیدا کن.",
+     "words": 6,
+     "lines": 2,
+     "size": 45,
+     "font": "Estedad"
+    },
+    "headings": [
+     {
+      "text": "FITRO",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 29,
+      "vw": 3.8,
+      "font": "Arial",
+      "weight": 850,
+      "tracking": -0.065,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.18,
+      "top": 16,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "باشگاه مناسب خودت رو پیدا کن.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 45,
+      "vw": 5.9,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.065,
+      "leading": 1.36,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.72,
+      "top": 136,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "بدنسازی",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بوکس",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.15,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "یوگا",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "کراس‌فیت",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "پدل",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.15,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بدنسازی",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بوکس",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "یوگا",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "کراس‌فیت",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "پدل",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بدنسازی",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بوکس",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "یوگا",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "کراس‌فیت",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "پدل",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 926,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "شنا",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 931,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "شنا",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 931,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "شنا",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 931,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "باشگاهت رو پیدا کن",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.063,
+      "leading": 1.42,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1622,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "بستهٔ امتیاز بگیر",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.063,
+      "leading": 1.42,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1656,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "ورودت رو ثبت کن",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.063,
+      "leading": 1.42,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1656,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "FITRO",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 29,
+      "vw": 3.8,
+      "font": "Arial",
+      "weight": 850,
+      "tracking": -0.065,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.18,
+      "top": 3892,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 24,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 3,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Estedad",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.04,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      25,
+      29,
+      31,
+      45,
+      48
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Estedad",
+      "size": 16,
+      "leading": 1.95,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 12.4
+     },
+     "measureChars": 35,
+     "max": {
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Estedad",
+      "text": "باشگاهت رو پیدا کن"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.04,
+     "centerShare": 0.22,
+     "smallText": 3
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0c0d0e",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#101214",
+       "top": 1164,
+       "hsl": {
+        "h": 210,
+        "s": 0.11,
+        "l": 0.07
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#e2ded9",
+       "share": 0.24
+      },
+      {
+       "color": "#f8f6f2",
+       "share": 0.18
+      },
+      {
+       "color": "#e6e4e1",
+       "share": 0.12
+      },
+      {
+       "color": "#e2dfdb",
+       "share": 0.11
+      },
+      {
+       "color": "#b9b8b8",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#ff773f",
+      "hsl": {
+       "h": 18,
+       "s": 1,
+       "l": 0.62
+      },
+      "fg": "#1a110d"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 6,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 5,
+     "withGradient": 4,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "رفتن به محتوای اصلی",
+      "ورود / ثبت‌نام",
+      "جست‌وجو",
+      "شهر",
+      "امکانات"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 7,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "form.search-bar.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -",
+      "button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -",
+      "button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -",
+      "button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -"
+     ],
+     "gradients": 2,
+     "scrims": 2,
+     "gradientSamples": [
+      "span.member-card-face.member-card-front → radial-gradient(at 100% 0px, rgba(121, 83, 56, 0.404), rgba(0, 0, 0, 0) 64%), repeating-linear-gradient(125deg",
+      "span#member-card-back.member-card-face.member-card-back → radial-gradient(at 0px 0px, rgba(115, 82, 58, 0.5), rgba(0, 0, 0, 0) 67%), linear-gradient(0deg, rgba(255, 255"
+     ],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 3,
+     "dashed": 0,
+     "blurred": 8,
+     "roundedBoxes": 21,
+     "boxRadius": 22,
+     "squareMedia": 3,
+     "roundedMedia": 18,
+     "mediaRadius": 22,
+     "textShadow": 12,
+     "cardRows": [
+      {
+       "count": 15,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 711
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.39
+     },
+     {
+      "type": "img",
+      "ratio": 0.23
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 73,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "estedad"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 3963,
+    "margins": {
+     "left": 0,
+     "right": 38
+    },
+    "sections": [
+     {
+      "sel": "section.hero.relative",
+      "tag": "section",
+      "top": 73,
+      "height": 480,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "باشگاه مناسب",
+       "size": 45,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 38,
+      "textLeft": 255,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#discover.discover",
+      "tag": "section",
+      "top": 593,
+      "height": 495,
+      "words": 25,
+      "media": 18,
+      "middle": 3439,
+      "heading": {
+       "text": "شنا",
+       "size": 31,
+       "tag": "strong"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 0,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#how.steps-scene",
+      "tag": "section",
+      "top": 1164,
+      "height": 2109,
+      "words": 15,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "باشگاهت رو پیدا کن",
+       "size": 48,
+       "tag": "h3"
+      },
+      "left": 184,
+      "right": 184,
+      "textLeft": 184,
+      "textRight": 184,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "section#points.membership.relative",
+      "tag": "section",
+      "top": 3321,
+      "height": 520,
+      "words": 90,
+      "media": 0,
+      "middle": 74,
+      "heading": {
+       "text": "امتیاز بگیر.",
+       "size": 25,
+       "tag": "h2"
+      },
+      "left": 38,
+      "right": 66,
+      "textLeft": 47,
+      "textRight": 66,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "باشگاه مناسب خودت رو پیدا کن.",
+      "size": 45,
+      "top": 136,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "بوکس",
+      "side": "left",
+      "px": 0
+     },
+     {
+      "text": "بوکس و ورزش‌های رزمی",
+      "side": "left",
+      "px": 0
+     }
+    ],
+    "edges": [
+     {
+      "x": 415,
+      "n": 2
+     },
+     {
+      "x": 366,
+      "n": 1
+     },
+     {
+      "x": 442,
+      "n": 1
+     },
+     {
+      "x": 461,
+      "n": 1
+     },
+     {
+      "x": 476,
+      "n": 1
+     },
+     {
+      "x": 563,
+      "n": 1
+     },
+     {
+      "x": 590,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 8,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.49,
+    0.86,
+    0.99,
+    0.81,
+    0.58
+   ],
+   "motion": {
+    "elements": 12,
+    "css": 4,
+    "transitions": 4,
+    "scripted": 4,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 3830,
+     "screens": 4.5,
+     "words": 298,
+     "img": 26,
+     "video": 0,
+     "canvas": 0,
+     "svg": 23,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 18,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "hero-640.webp",
+      "strength-420.webp",
+      "swimming-420.webp",
+      "boxing-420.webp",
+      "yoga-420.webp",
+      "padel-420.webp",
+      "strength-420.webp",
+      "swimming-420.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "باشگاه مناسب خودت رو پیدا کن.",
+     "words": 6,
+     "chars": 29,
+     "lines": 2,
+     "size": 35,
+     "vw": 9,
+     "font": "Estedad",
+     "weight": 820,
+     "tracking": -0.065,
+     "leading": 1.4,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 291,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "باشگاه مناسب خودت رو پیدا کن.",
+     "words": 6,
+     "lines": 2,
+     "size": 35,
+     "font": "Estedad"
+    },
+    "headings": [
+     {
+      "text": "FITRO",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 25,
+      "vw": 6.4,
+      "font": "Arial",
+      "weight": 850,
+      "tracking": -0.065,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.3,
+      "top": 17,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "باشگاه مناسب خودت رو پیدا کن.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 35,
+      "vw": 9,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.065,
+      "leading": 1.4,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 291,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "به سبک خودت تمرین کن",
+      "words": 5,
+      "chars": 20,
+      "lines": 1,
+      "size": 25,
+      "vw": 6.4,
+      "font": "Estedad",
+      "weight": 810,
+      "tracking": -0.052,
+      "leading": 1.4,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.65,
+      "top": 640,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "بدنسازی",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.24,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بوکس",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.31,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "یوگا",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.27,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "کراس‌فیت",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.31,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "پدل",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.29,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بدنسازی",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.24,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بوکس",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "یوگا",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.27,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "کراس‌فیت",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "پدل",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بدنسازی",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "بوکس",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "یوگا",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.27,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "کراس‌فیت",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "پدل",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 964,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "شنا",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 969,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "شنا",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 969,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "شنا",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Estedad",
+      "weight": 700,
+      "tracking": -0.043,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 969,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "باشگاهت رو پیدا کن",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.063,
+      "leading": 1.42,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1505,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "بستهٔ امتیاز بگیر",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.063,
+      "leading": 1.42,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1505,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "ورودت رو ثبت کن",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Estedad",
+      "weight": 820,
+      "tracking": -0.063,
+      "leading": 1.42,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1533,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "امتیاز بگیر. به سبک فیت‌رو ورزش کن.",
+      "words": 7,
+      "chars": 35,
+      "lines": 2,
+      "size": 25,
+      "vw": 6.4,
+      "font": "Estedad",
+      "weight": 810,
+      "tracking": -0.052,
+      "leading": 1.4,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 2936,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "FITRO",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 25,
+      "vw": 6.4,
+      "font": "Arial",
+      "weight": 850,
+      "tracking": -0.065,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.3,
+      "top": 3648,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 26,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 3,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Estedad",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.04,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      25,
+      26,
+      30,
+      35
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Estedad",
+      "size": 16,
+      "leading": 1.95,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 12.4
+     },
+     "measureChars": 38,
+     "max": {
+      "size": 35,
+      "vw": 9,
+      "font": "Estedad",
+      "text": "باشگاه مناسب"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.04,
+     "centerShare": 0.22,
+     "smallText": 5
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0c0d0e",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#151618",
+       "top": 734,
+       "hsl": {
+        "h": 220,
+        "s": 0.07,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#101214",
+       "top": 1166,
+       "hsl": {
+        "h": 210,
+        "s": 0.11,
+        "l": 0.07
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#e2ded9",
+       "share": 0.25
+      },
+      {
+       "color": "#f8f6f2",
+       "share": 0.17
+      },
+      {
+       "color": "#e6e4e1",
+       "share": 0.12
+      },
+      {
+       "color": "#e2dfdb",
+       "share": 0.11
+      },
+      {
+       "color": "#b9b8b8",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#ff773f",
+      "hsl": {
+       "h": 18,
+       "s": 1,
+       "l": 0.62
+      },
+      "fg": "#1a110d"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 5,
+     "radius": "pill",
+     "height": 43,
+     "withShadow": 4,
+     "withGradient": 3,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "رفتن به محتوای اصلی",
+      "جست‌وجو",
+      "شهر",
+      "امکانات",
+      "پذیرش"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 7,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "form.search-bar.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -",
+      "button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -",
+      "button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -",
+      "button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -"
+     ],
+     "gradients": 2,
+     "scrims": 3,
+     "gradientSamples": [
+      "span.member-card-face.member-card-front → radial-gradient(at 100% 0px, rgba(121, 83, 56, 0.404), rgba(0, 0, 0, 0) 64%), repeating-linear-gradient(125deg",
+      "span#member-card-back.member-card-face.member-card-back → radial-gradient(at 0px 0px, rgba(115, 82, 58, 0.5), rgba(0, 0, 0, 0) 67%), linear-gradient(0deg, rgba(255, 255"
+     ],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 3,
+     "dashed": 0,
+     "blurred": 8,
+     "roundedBoxes": 21,
+     "boxRadius": 18,
+     "squareMedia": 3,
+     "roundedMedia": 18,
+     "mediaRadius": 18,
+     "textShadow": 12,
+     "cardRows": [
+      {
+       "count": 15,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 743
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.44
+     },
+     {
+      "type": "img",
+      "ratio": 0.11
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 67,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "estedad"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 3830,
+    "margins": {
+     "left": 27,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section.hero.relative",
+      "tag": "section",
+      "top": 67,
+      "height": 536,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "باشگاه مناسب",
+       "size": 35,
+       "tag": "h1"
+      },
+      "left": 27,
+      "right": 20,
+      "textLeft": 40,
+      "textRight": 20,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#discover.discover",
+      "tag": "section",
+      "top": 640,
+      "height": 472,
+      "words": 20,
+      "media": 18,
+      "middle": 2014,
+      "heading": {
+       "text": "شنا",
+       "size": 26,
+       "tag": "strong"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 39,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#how.steps-scene",
+      "tag": "section",
+      "top": 1166,
+      "height": 1646,
+      "words": 15,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "ورودت رو ثبت کن",
+       "size": 30,
+       "tag": "h3"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 35,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "section#points.membership.relative",
+      "tag": "section",
+      "top": 2845,
+      "height": 746,
+      "words": 90,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "امتیاز بگیر.",
+       "size": 25,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 28,
+      "textLeft": 35,
+      "textRight": 36,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "باشگاه مناسب خودت رو پیدا کن.",
+      "size": 35,
+      "top": 291,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 45,
+      "n": 2
+     },
+     {
+      "x": 117,
+      "n": 2
+     },
+     {
+      "x": 236,
+      "n": 2
+     },
+     {
+      "x": 87,
+      "n": 1
+     },
+     {
+      "x": 161,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 8,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "1 eyebrow/kicker label(s) above headings: \"بسته‌های امتیاز فیت‌رو\" above \"امتیاز بگیر. به سبک فیت‌رو ورزش کن.\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence."
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "2 gradient fill(s): span.member-card-face.member-card-front → radial-gradient(at 100% 0px, rgba(121, 83, 56, 0.404), rgba(0, 0, 0, 0) 64%), repeating-linear-gradient(125deg | span#member-card-back.member-card-face.member-card-back → radial-gradient(at 0px 0px, rgba(115, 82, 58, 0.5), rgba(0, 0, 0, 0) 67%), linear-gradient(0deg, rgba(255, 255",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "7 box-shadow(s) on elements at rest: form.search-bar.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px - | button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px - | button.filter-chip.glass-surface → rgba(255, 255, 255, 0.19) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px -",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "text-shadow",
+   "width": 1440,
+   "message": "12 text-shadow(s).",
+   "fix": "Remove; fix legibility with a scrim or a different crop.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "button-fx",
+   "width": 1440,
+   "message": "Buttons with gradient fill and shadow/glow.",
+   "fix": "Flat fill, one colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "3 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "glass",
+   "width": 1440,
+   "message": "8 backdrop-blur surfaces.",
+   "fix": "One blurred sticky bar at most; glass cards are a tell.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (text #f8f6f2).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "15 different font sizes (11, 12, 13, 14, 16, 17, 18, 19, 22, 24, 29, 41, 52, 68, 91).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "side-scroll",
+   "width": 1440,
+   "message": "1 row(s) scroll sideways with content past their edge.",
+   "fix": "Jurors and most visitors read a row cut at the edge as clipped, not as scrollable. Wrap it onto more lines, or end it inside the grid.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "small-text",
+   "width": 1440,
+   "message": "2 text block(s) under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 64px on the left, 100px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "empty-middle",
+   "width": 1440,
+   "message": "1 section(s) have content at both edges and 4877px of nothing between: \"شنا\"",
+   "fix": "Bring the two parts together on the grid, or put the picture or figure of the section in the middle. An empty middle third reads as a hole, the same as an empty half.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "ragged-edges",
+   "width": 1440,
+   "message": "Left-aligned text starts at 7 different lines (862px, 803px, 924px, 935px, 977px, 1089px, 1106px); the three most used hold only 50% of it.",
+   "fix": "Pick two or three anchor lines from the grid and start every heading and paragraph on one of them.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 1440,
+   "message": "Large text lies under another element at some scroll position: \"باشگاهت رو پیدا کن\" (screen 4, 100% hidden); \"بستهٔ امتیاز بگیر\" (screen 4, 100% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "pinned-over-picture",
+   "width": 1440,
+   "message": "Pinned large text slides across pictures while the page scrolls: \"باشگاهت رو پیدا کن\" (screen 4, 100% over a picture); \"بستهٔ امتیاز بگیر\" (screen 4, 100% over a picture); \"ورودت رو ثبت کن\" (screen 4, 100% over a picture)",
+   "fix": "Jurors read a pinned title crossing drawings or photographs as a collision. Keep the pictures in the column the title does not occupy, or unpin it.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Little motion: 12 element(s) moved while the page loaded and scrolled.",
+   "fix": "Give every section an entrance for its parts (not one fade of the whole block) and add one moving picture: a looping clip or a slow move on a photograph."
+  },
+  {
+   "level": "FAIL",
+   "id": "edge-text",
+   "width": 768,
+   "message": "2 text block(s) sit within 16px of the screen edge: \"بوکس\" (0px from the left); \"بوکس و ورزش‌های رزمی\" (0px from the left)",
+   "fix": "Keep text inside the page margin (16–32px or more). Only display type deliberately bled past the edge may touch it."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 390,
+   "message": "5 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\output\\fitro-refinement-before\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\output\\fitro-refinement-before\\desktop-page-01.jpg",
+    "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\output\\fitro-refinement-before\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\output\\fitro-refinement-before\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\output\\fitro-refinement-before\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\output\\fitro-refinement-before\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\Asus\\Documents\\ChatGPT\\fitro\\output\\fitro-refinement-before\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

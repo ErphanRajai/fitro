@@ -1,0 +1,33 @@
+@font-face {
+  font-family: Estedad;
+  src: url("/fonts/estedad-arabic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+200C-200F,U+2010,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFF;
+}
+
+@font-face {
+  font-family: Estedad;
+  src: url("/fonts/estedad-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --paper: #101112;
+  --panel: #1b1d1f;
+  --ink: #f7f6f3;
+  --muted: #c5c4c2;
+  --accent: #ff4d00;
+  --accent-hover: #ff6726;
+  --accent-ink: #111213;
+  --line: #ffffff1d;
+  --font-fa: Estedad, Tahoma, sans-serif;
+  --frame-width: 1240px;
+  --frame-gutter: clamp(19px, 5vw, 84px);
+  --section-gap: clamp(60px, 8vw, 116px);
+  --motion: 160ms ease-out;
+  --glass-blur: 8px;
+}
+
